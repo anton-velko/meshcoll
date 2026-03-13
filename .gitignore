@@ -88,9 +88,7 @@ Assets/SceneDependencyCache.meta
 .vsconfig
 .DS_Store
 
-# Other
-Assets/Samples
-Assets/Samples.meta
+
 Assets/Art/City/Houdini/HDA/backup
 Assets/Art/City/Houdini/HDA/backup.meta
 heu_session.txt
